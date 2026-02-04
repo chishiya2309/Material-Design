@@ -8,7 +8,7 @@
 
         <item
             android:id="@+id/nav_cycle"
-            android:icon="@drawable/icons8_cycling_500"
+            android:icon="@drawable/cycling"
             android:title="Cycling" />
 
         <item
