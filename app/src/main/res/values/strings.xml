@@ -1,3 +1,26 @@
 <resources>
-    <string name="app_name">MaterialDesign</string>
+    <string name="app_name">Traveling</string>
+    <string name="tvHeader">Traveling</string>
+    <string name="tvWebsite" translatable="false">www.hungtravel.com</string>
+    <string name="tvTravel">Traveling</string>
+    <string name="tvStart">Start a new Journey</string>
+    <string name="tvWalking">Walking</string>
+    <string name="tvBoating">Boating</string>
+    <string name="tvBus" translatable="false">Bus</string>
+    <string name="tvTrain">Metro</string>
+    <string name="tvCycling">Cycling</string>
+    <string name="tvAirplane">Airplane</string>
+
+    <string name="navigation_drawer_open" translatable="false">Close navigation drawer</string>
+    <string name="navigation_drawer_close" translatable="false">Open navigation drawer</string>
+
+    <string name="item_home">Home</string>
+    <string name="item_profile">Profile</string>
+    <string name="item_share">Share</string>
+    <string name="item_login">Login</string>
+    <string name="item_logout">Logout</string>
+
+    <string name="item_rate">Rate Us</string>
+    <string name="item_communicate">Communicate</string>
+
 </resources>

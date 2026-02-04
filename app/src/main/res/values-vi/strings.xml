@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Du lịch</string>
+    <string name="tvHeader">Du lịch</string>
+    <string name="tvTravel">Du lịch</string>
+    <string name="tvStart">Bắt đầu một chuyến hành trình mới</string>
+    <string name="tvWalking">Đi bộ</string>
+    <string name="tvBoating">Thuyền</string>
+    <string name="tvTrain">Tàu điện</string>
+    <string name="tvCycling">Đạp xe</string>
+    <string name="tvAirplane">Máy bay</string>
+
+    <string name="item_home">Trang chủ</string>
+    <string name="item_profile">Hồ sơ của tôi</string>
+    <string name="item_share">Chia sẻ ứng dụng</string>
+    <string name="item_login">Đăng nhập</string>
+    <string name="item_logout">Đăng xuất</string>
+    <string name="item_rate">Đánh giá</string>
+    <string name="item_communicate">Kết nối</string>
+
+</resources>
