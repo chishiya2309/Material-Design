@@ -23,4 +23,8 @@
     <string name="item_rate">Rate Us</string>
     <string name="item_communicate">Communicate</string>
 
+    <string name="undev_share">The Share feature is under development.</string>
+    <string name="undev_login">The Login feature is under development.</string>
+    <string name="undev_rate">The Rate Us feature is under development.</string>
+
 </resources>

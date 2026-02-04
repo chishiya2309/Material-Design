@@ -18,4 +18,9 @@
     <string name="item_rate">Đánh giá</string>
     <string name="item_communicate">Kết nối</string>
 
+    <string name="undev_share">Tính năng Chia sẻ vẫn đang được phát triển.</string>
+    <string name="undev_login">Tính năng đăng nhập vẫn đang được phát triển.</string>
+    <string name="undev_rate">Tính năng đánh giá vẫn đang được phát triển.</string>
+
+
 </resources>

@@ -1,7 +1,10 @@
 package hcmute.edu.vn.lequanghung_23110110;
 
+import android.content.Intent;
 import android.os.Bundle;
+import android.view.Menu;
 import android.view.MenuItem;
+import android.widget.Toast;
 
 import androidx.activity.EdgeToEdge;
 import androidx.activity.OnBackPressedCallback;
@@ -36,12 +39,22 @@ public class MainActivity extends AppCompatActivity implements NavigationView.On
         setSupportActionBar(toolbar);
 
         /*Navigation drawer menu*/
+
+        //Hide or show items
+        Menu menu = navigationView.getMenu();
+        menu.findItem(R.id.nav_logout).setVisible(false);
+        menu.findItem(R.id.nav_profile).setVisible(false);
+
+
+
         navigationView.bringToFront();
         ActionBarDrawerToggle toggle = new ActionBarDrawerToggle(this, drawerLayout, toolbar, R.string.navigation_drawer_open, R.string.navigation_drawer_open);
         drawerLayout.addDrawerListener(toggle);
         toggle.syncState();
 
         navigationView.setNavigationItemSelectedListener(this);
+
+        navigationView.setCheckedItem(R.id.nav_home);
 
         /*Xử lý nút back*/
         getOnBackPressedDispatcher().addCallback(this, new OnBackPressedCallback(true) {
@@ -59,6 +72,29 @@ public class MainActivity extends AppCompatActivity implements NavigationView.On
 
     @Override
     public boolean onNavigationItemSelected(@NonNull MenuItem menuItem) {
+        int id = menuItem.getItemId();
+
+        if (id == R.id.nav_home) {
+            // Handle home action
+        } else if (id == R.id.nav_bus) {
+            Intent intent = new Intent(MainActivity.this, Bus.class);
+            startActivity(intent);
+        }   else if (id == R.id.nav_cycle) {
+            Intent intent = new Intent(MainActivity.this, Cycling.class);
+            startActivity(intent);
+        }  else if (id == R.id.nav_plane) {
+            Intent intent = new Intent(MainActivity.this, Airplane.class);
+            startActivity(intent);
+        }else if (id == R.id.nav_login) {
+            Toast.makeText(this, R.string.undev_login, Toast.LENGTH_SHORT).show();
+        }
+        else if (id == R.id.nav_share) {
+            Toast.makeText(this, R.string.undev_share, Toast.LENGTH_SHORT).show();
+        }else if (id == R.id.nav_rate) {
+            Toast.makeText(this, R.string.undev_rate, Toast.LENGTH_SHORT).show();
+        }
+
+        drawerLayout.closeDrawer(GravityCompat.START);
         return true;
     }
 }
